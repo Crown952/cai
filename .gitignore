@@ -1,0 +1,42 @@
+# 编译产物和 IDE 工程文件
+build/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.ilk
+*.pdb
+*.idb
+*.exp
+*.out
+*.stackdump
+.vs/
+.vscode/
+.idea/
+*.sln
+*.vcxproj
+*.vcxproj.*
+*.xise
+*.bit
+*.bgn
+*.ncd
+*.twr
+*.pcf
+*.gise
+*.sch
+*.cmd_log
+*.xrpt
+
+# 运行输出与临时文件
+exp/exp4/output/
+*.tmp
+*.log
+*.crdownload
+
+# 大规模基准、外部排序数据（按课程说明仅在本地保留）
+exp/exp4/data/benchmark/
+exp/exp4/data/external/
